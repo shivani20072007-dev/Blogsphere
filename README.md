@@ -12,7 +12,7 @@ Users can create an account, publish blogs, edit or delete their posts, and enga
 ### User Management
 - Create a new user account.
 - Manage user account details.
-- Secure user authentication.
+- User authentication.
 
 ### Blog Management
 - Create and publish blog posts.
@@ -46,45 +46,6 @@ Users can create an account, publish blogs, edit or delete their posts, and enga
 | Like Blog | Users can like blog posts. |
 | Like Comment | Users can like comments. |
 
-## Getting Started
-
-### Prerequisites
-
-Make sure you have the required development tools and dependencies installed.
-
-### Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd <project-folder>
-   ```
-
-3. Install the dependencies required for the project.
-
-4. Configure the required environment variables.
-
-5. Start the application using the appropriate development command.
-
-## Project Structure
-
-text
-blog-website/
-│
-├── frontend/
-├── backend/
-├── README.md
-└── .gitignore
-
-
-*Note: The project structure may vary depending on the implementation.*
-
 ## Future Enhancements
 
 - Add blog categories and tags.
@@ -92,7 +53,3 @@ blog-website/
 - Add user profile pages.
 - Support image uploads in blog posts.
 - Add pagination for blogs and comments.
-
-## Author
-
-[Your Name]
